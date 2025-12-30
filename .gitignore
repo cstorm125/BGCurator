@@ -1,0 +1,109 @@
+# ==========================================
+# ML Project Specifics (Custom Overrides)
+# ==========================================
+
+# Preserve directory structure via .gitkeep but ignore large contents
+data/*
+!data/.gitkeep
+
+checkpoint/*
+!checkpoint/.gitkeep
+
+log/*
+!log/.gitkeep
+
+# Explicitly ignore TensorBoard event files but keep the directory
+log/tensorboard/*
+!log/tensorboard/.gitkeep
+
+# Ignore local configuration overrides
+config/local_*.yaml
+
+# Symlinks are handled as small text files by Git; no need to ignore notebook/src or python_script/src
+
+# ==========================================
+# Standard Python & Tooling (Merged)
+# ==========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+
+# UV
+# We keep uv.lock commented out by default to encourage reproducibility 
+# (Committing uv.lock ensures everyone uses the exact same versions)
+# uv.lock
+
+# IDEs
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+
+# Ruff / Linting
+.ruff_cache/
+.mypy_cache/
+
+# Streamlit/Marimo
+.streamlit/secrets.toml
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# System files
+.DS_Store
+Thumbs.db
